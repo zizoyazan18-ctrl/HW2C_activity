@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HW2C_activity</string>
+    <string name="personal_information">Personal Info\n</string>
+    <string name="your_order">your order\n</string>
+    <string name="your_favourites">your favourites</string>
+    <string name="payment">payment</string>
+    <string name="recommended_shops">recommended shops</string>
+    <string name="nearest_shop">nearest shop</string>
+</resources>
